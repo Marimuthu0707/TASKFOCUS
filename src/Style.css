@@ -34,7 +34,7 @@ header p {
 
 .task-form {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: wrap; align-items: center;
   gap: 8px;
   margin: 16px 0;
 }
@@ -58,7 +58,7 @@ header p {
   font-size: 14px;
 }
 
-#inp button {
+#inp button { white-space: nowrap;
   border: 0;
   background: #111111;
   color: #ffffff;
@@ -126,7 +126,7 @@ header p {
   background: #16a34a;
 }
 
-.clear-btn {
+.badge, .task-list small { text-transform: capitalize; }.clear-btn {
   margin-top: 16px;
   background: #dc2626;
   color: #ffffff;
